@@ -1,0 +1,2 @@
+[console_scripts]
+swim-analyze = swimbit_like.cli:main

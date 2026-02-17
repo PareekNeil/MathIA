@@ -1,0 +1,50 @@
+pool_length_m: 50
+lane_number: 4
+camera_view: side
+fps_override: null
+includes_start: true
+includes_turn: true
+includes_finish: true
+process_every_n: 1
+pose_backend: mediapipe
+pose_keypoints_input_csv: null
+
+known_markers:
+  wall_line_points:
+    - [120, 80]
+    - [120, 580]
+  marker15_line_points: null
+  flags5m_points: null
+  waterline_points:
+    - [40, 220]
+    - [1240, 226]
+
+calibration:
+  mode: B
+  axis_points_px:
+    - [120, 300]
+    - [1180, 300]
+  known_distance_points_px:
+    - [120, 300]
+    - [1180, 300]
+  known_distance_m: 50
+  lane_width_m: 2.5
+
+manual_events: {}
+
+thresholds:
+  low_confidence: 0.35
+  entry_min_duration_frames: 3
+  breakout_sustain_frames: 6
+  breakout_wrist_energy_threshold: 7.5
+  wall_contact_tol_m: 0.75
+  wall_contact_tol_px: 30
+  touch_extension_threshold_px: 35
+  ankle_push_speed_threshold_mps: 0.7
+  ankle_push_speed_threshold_pxps: 40
+
+stroke_params:
+  min_hz: 0.4
+  max_hz: 1.2
+  min_peak_prominence: 4.0
+  min_peak_distance_s: 0.45
