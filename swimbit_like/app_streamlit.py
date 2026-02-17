@@ -10,7 +10,11 @@ import numpy as np
 import streamlit as st
 import yaml
 
-from .pipeline import run_video_analysis
+try:
+    from .pipeline import run_video_analysis
+except ImportError:
+    # Streamlit executes this file as a script, not as a package module.
+    from swimbit_like.pipeline import run_video_analysis
 
 
 DEFAULT_CONFIG = {
